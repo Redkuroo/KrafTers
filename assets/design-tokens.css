@@ -1,0 +1,155 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-pink-50: #FFF1F8;
+  --primitive-color-pink-100: #FDE7F4;
+  --primitive-color-pink-200: #FBCBE7;
+  --primitive-color-pink-300: #FA9AD3;
+  --primitive-color-pink-400: #F972C5;
+  --primitive-color-pink-500: #F750B8;
+  --primitive-color-pink-700: #B0127A;
+  --primitive-color-pink-800: #8A0E60;
+  --primitive-color-gold-100: #F3E6D3;
+  --primitive-color-gold-200: #E6CDAA;
+  --primitive-color-gold-300: #D7AE7C;
+  --primitive-color-gold-500: #BE894B;
+  --primitive-color-gold-700: #85582A;
+  --primitive-color-neutral-0: #FFFFFF;
+  --primitive-color-neutral-50: #FBF7F2;
+  --primitive-color-neutral-100: #F4ECE2;
+  --primitive-color-neutral-200: #E5DAD0;
+  --primitive-color-neutral-300: #CFC4BE;
+  --primitive-color-neutral-400: #8C7F84;
+  --primitive-color-neutral-600: #6B5E63;
+  --primitive-color-neutral-700: #44403C;
+  --primitive-color-neutral-800: #292524;
+  --primitive-color-neutral-900: #1C1917;
+  --primitive-color-sage-100: #E6E9DF;
+  --primitive-color-sage-300: #B9C2AE;
+  --primitive-color-lilac-100: #EEE6F0;
+  --primitive-color-lilac-300: #CDB9D4;
+  --primitive-color-red-700: #B42318;
+  --primitive-color-green-700: #1F6B3F;
+  --primitive-color-glass: rgb(251 247 242 / 0.86);
+  --primitive-color-scrim: rgb(28 25 23 / 0.5);
+  --primitive-spacing-1: 0.25rem;
+  --primitive-spacing-2: 0.5rem;
+  --primitive-spacing-3: 0.75rem;
+  --primitive-spacing-4: 1rem;
+  --primitive-spacing-6: 1.5rem;
+  --primitive-spacing-8: 2rem;
+  --primitive-spacing-12: 3rem;
+  --primitive-spacing-16: 4rem;
+  --primitive-spacing-24: 6rem;
+  --primitive-radius-sm: 0.5rem;
+  --primitive-radius-md: 0.75rem;
+  --primitive-radius-full: 9999px;
+  --primitive-shadow-sm: 0 1px 2px rgb(60 30 40 / 0.06), 0 2px 8px rgb(60 30 40 / 0.04);
+  --primitive-shadow-md: 0 2px 4px rgb(60 30 40 / 0.06), 0 12px 28px rgb(60 30 40 / 0.10);
+  --primitive-shadow-lg: 0 4px 10px rgb(60 30 40 / 0.08), 0 24px 48px rgb(60 30 40 / 0.14);
+  --primitive-duration-fast: 150ms;
+  --primitive-duration-base: 250ms;
+  --primitive-duration-slow: 500ms;
+  --primitive-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --primitive-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --primitive-font-serif: 'Playfair Display Variable', Georgia, 'Times New Roman', serif;
+  --primitive-font-sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/* === SEMANTIC === */
+:root {
+  --color-background: #FBF7F2;
+  --color-foreground: #1C1917;
+  --color-card: #FFFFFF;
+  --color-muted: #F4ECE2;
+  --color-muted-foreground: #6B5E63;
+  --color-primary: #F750B8;
+  --color-primary-foreground: #1C1917;
+  --color-secondary: #FDE7F4;
+  --color-secondary-foreground: #8A0E60;
+  --color-accent: #FFF1F8;
+  --color-link: #B0127A;
+  --color-link-hover: #8A0E60;
+  --color-gold: #BE894B;
+  --color-gold-text: #85582A;
+  --color-border: #E5DAD0;
+  --color-input: #8C7F84;
+  --color-ring: #1C1917;
+  --color-inverse: #1C1917;
+  --color-inverse-foreground: #FBF7F2;
+  --color-inverse-muted: #CFC4BE;
+  --color-inverse-border: #44403C;
+  --color-inverse-accent: #FA9AD3;
+  --color-destructive: #B42318;
+  --color-success: #1F6B3F;
+  --color-scrim: rgb(28 25 23 / 0.5);
+  --font-heading: 'Playfair Display Variable', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --type-display: clamp(3rem, 7.2vw, 6.5rem);
+  --type-title: clamp(2.5rem, 5vw, 4.25rem);
+  --type-section: clamp(2.125rem, 4vw, 3.5rem);
+  --type-index: clamp(1.75rem, 3.2vw, 2.75rem);
+  --type-statement: clamp(1.625rem, 3vw, 2.625rem);
+  --type-subtitle: clamp(1.375rem, 2vw, 1.75rem);
+  --type-lead: clamp(1.0625rem, 1.4vw, 1.25rem);
+  --type-label: 0.8125rem;
+  --leading-display: 1.02;
+  --leading-heading: 1.1;
+  --leading-statement: 1.3;
+  --leading-body: 1.6;
+  --tracking-tight: -0.02em;
+  --tracking-label: 0.12em;
+  --layout-max: 84rem;
+  --layout-gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --layout-section: clamp(4rem, 9vw, 8rem);
+  --layout-nav: 4.5rem;
+  --layout-bar: 5.5rem;
+  --layout-measure: 65ch;
+  --motion-fast: 150ms;
+  --motion-base: 250ms;
+  --motion-slow: 500ms;
+  --motion-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-exit: cubic-bezier(0.4, 0, 1, 1);
+  --z-raised: 10;
+  --z-bar: 20;
+  --z-nav: 30;
+  --z-overlay: 50;
+  --focus-width: 3px;
+  --focus-offset: 3px;
+}
+
+/* === COMPONENTS === */
+:root {
+  --button-bg: #F750B8;
+  --button-bg-hover: #F972C5;
+  --button-bg-active: #FA9AD3;
+  --button-fg: #1C1917;
+  --button-radius: 9999px;
+  --button-height: 3rem;
+  --tile-radius: 0.75rem;
+  --tile-shadow: 0 1px 2px rgb(60 30 40 / 0.06), 0 2px 8px rgb(60 30 40 / 0.04);
+  --tile-shadow-hover: 0 2px 4px rgb(60 30 40 / 0.06), 0 12px 28px rgb(60 30 40 / 0.10);
+  --field-radius: 0.5rem;
+  --field-border: #8C7F84;
+  --float-shadow: 0 4px 10px rgb(60 30 40 / 0.08), 0 24px 48px rgb(60 30 40 / 0.14);
+  --glass-bg: rgb(251 247 242 / 0.86);
+  --glass-blur: 16px;
+  --art-ink: #292524;
+  --art-paper: #FFFFFF;
+  --art-cream: #F4ECE2;
+  --art-pink: #F750B8;
+  --art-pink-soft: #FBCBE7;
+  --art-pink-deep: #B0127A;
+  --art-gold: #BE894B;
+  --art-gold-soft: #E6CDAA;
+  --art-bg-blush: #FDE7F4;
+  --art-bg-sand: #F3E6D3;
+  --art-bg-sage: #E6E9DF;
+  --art-bg-lilac: #EEE6F0;
+  --art-shade-blush: #FBCBE7;
+  --art-shade-sand: #E6CDAA;
+  --art-shade-sage: #B9C2AE;
+  --art-shade-lilac: #CDB9D4;
+}
